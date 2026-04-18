@@ -1,0 +1,18 @@
+.App {
+  text-align: center;
+}
+
+.card {
+  display: grid;
+  gap: 10px;
+  text-align: center;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.header {
+  margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
