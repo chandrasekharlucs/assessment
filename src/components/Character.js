@@ -5,7 +5,7 @@ const cardStyle = {
   borderRadius: "8px",
   padding: "10px",
   textAlign: "center",
-  width: "150px",
+  width: "auto",
 };
 
 const imgStyle = {
